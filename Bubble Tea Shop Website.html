@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuththara - Bubble Tea Shop</title>
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff5f5;
+            color: #333;
+        }
+        header {
+            background-color: #ff6b6b;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        header img {
+            height: 60px;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        nav a:hover {
+            color: #ffeb3b;
+            transform: scale(1.1);
+        }
+        section {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1, h2 {
+            color: #ff6b6b;
+        }
+        .hero-img {
+            width: 100%;
+            max-width: 800px;
+            border-radius: 10px;
+            display: block;
+            margin: 20px auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .menu-item {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .menu-item img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+        .menu-item img:hover {
+            transform: scale(1.05);
+        }
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul li {
+            background-color: white;
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #ff6b6b;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        footer {
+            background-color: #ff6b6b;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                margin-top: 1rem;
+            }
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+            .menu-item img {
+                width: 150px;
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HTML Structure -->
+    <header>
+        <img src="tea logo.jpg" alt="tea Logo">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#locations">Locations</a>
+            <a href="#about">About Us</a>
+            <a href="#contact" id="contact-link">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home">
+        <h1>Welcome to Anu shop!</h1>
+        <p>Your perfect bubble tea experience awaits!</p>
+        <img src="bubble tea.jpg" alt="Bubble Tea" class="hero-img">
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <ul>
+            <li>Classic Milk Tea - Rs.150/=</li>
+            <li>Taro Bubble Tea - Rs.160/=</li>
+            <li>Matcha Latte - Rs.200/=</li>
+            <li>Strawberry Frostie - Rs.180/=</li>
+            <li>Thai Tea Special - Rs.100/=</li>
+        </ul>
+        <div class="menu-item">
+            <img src="milk.jpeg" alt="Classic Milk Tea">
+            <img src="Taro.jpg" alt="Taro Bubble Tea">
+            <img src="Matcha Latte.jpg" alt="Matcha Latte">
+            <img src="Strawberry Frostie.jpeg" alt="Strawberry Frostie">
+            <img src="Thai Tea Specia.jpg" alt="Thai Tea Special">
+        </div>
+    </section>
+
+    <section id="locations">
+        <h2>Our Locations</h2>
+        <table>
+            <tr>
+                <th>City</th>
+                <th>Address</th>
+                <th>Hours</th>
+            </tr>
+            <tr>
+                <td>Colombo</td>
+                <td>123 Colombo Street</td>
+                <td>9AM-9PM</td>
+            </tr>
+            <tr>
+                <td>Kandy</td>
+                <td>456 Kandy street</td>
+                <td>10AM-8PM</td>
+            </tr>
+            <tr>
+                <td>Galle</td>
+                <td>789 Galle Road</td>
+                <td>10AM-7PM</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>Founded in 2025, Anuththara is dedicated to bringing authentic bubble tea flavors with a modern twist.</p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: hello@Anuththara.com</p>
+        <p>Phone: 076-6904869</p>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Anuththara. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Simple JavaScript function
+        document.getElementById('contact-link').addEventListener('click', function(event) {
+            event.preventDefault();
+            alert("Contact us at hello@Anuththara.com or call 076-6904869!");
+            
+            // Bonus animation
+            const contactSection = document.getElementById('contact');
+            contactSection.style.backgroundColor = '#ffebee';
+            setTimeout(() => {
+                contactSection.style.backgroundColor = 'transparent';
+            }, 1000);
+        });
+
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
